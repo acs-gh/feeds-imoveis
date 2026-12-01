@@ -4,10 +4,139 @@
   <Provider>Praedium</Provider>
   <Email>integracoes@praedium.com.br</Email>
   <ContactName>Praedium Tecnologia Imobiliária</ContactName>
-  <PublishDate>2026-11-28T05:47:27</PublishDate>
+  <PublishDate>2026-12-01T05:47:27</PublishDate>
   <Telephone>13-3032 3823</Telephone>
  </Header>
  <Listings>
+  <Listing>
+    <ListingID>101</ListingID>
+    <Title><![CDATA[Impecável Apartamento com Vista para o Cristo na Melhor Localização de Botafogo!]]></Title>
+    <TransactionType>For Sale</TransactionType>
+    <PublicationType>STANDARD</PublicationType>
+    <Media>
+      <Item medium="video">https://www.youtube.com/watch?v=EE2vmNLSaK4</Item>
+      <Item medium="image" caption="img0" primary="true">https://cdn3.praedium.com.br/12337U6vRpooGV6FIo5m/31977739111520839/fvmim1o2otqzmtbhodllzwri_md.jpg</Item>
+      <Item medium="image" caption="img1">https://cdn3.praedium.com.br/12337U6vRpooGV6FIo5m/31977738542556566/8np5qto2otqzmtbhogexzdvk_md.jpg</Item>
+      <Item medium="image" caption="img2">https://cdn3.praedium.com.br/12337U6vRpooGV6FIo5m/31977738043117964/yfwk3q2otqzmtbhodi4mtey_md.jpg</Item>
+      <Item medium="image" caption="img3">https://cdn3.praedium.com.br/12337U6vRpooGV6FIo5m/31977737404853588/cyyjt5w2otqzmtbhnzdmzge5_md.jpg</Item>
+      <Item medium="image" caption="img4">https://cdn3.praedium.com.br/12337U6vRpooGV6FIo5m/31977741042918216/ytylj302otqzmtbhytbiogqy_md.jpg</Item>
+      <Item medium="image" caption="img5">https://cdn3.praedium.com.br/12337U6vRpooGV6FIo5m/31977740571531176/zksbmdm2otqzmtbhytbln2i5_md.jpg</Item>
+      <Item medium="image" caption="img6">https://cdn3.praedium.com.br/12337U6vRpooGV6FIo5m/31977739950514842/mn9ihza2otqzmtbhytexnje2_md.jpg</Item>
+      <Item medium="image" caption="img7">https://cdn3.praedium.com.br/12337U6vRpooGV6FIo5m/31977742397640962/eks7oma2otqzmtbhyme5owm0_md.jpg</Item>
+      <Item medium="image" caption="img8">https://cdn3.praedium.com.br/12337U6vRpooGV6FIo5m/31977741580926206/vyzugsi2otqzmtbhymfintyz_md.jpg</Item>
+      <Item medium="image" caption="img9">https://cdn3.praedium.com.br/12337U6vRpooGV6FIo5m/31977744056055488/a3bm6u42otqzmtbhzdbmngiz_md.jpg</Item>
+      <Item medium="image" caption="img10">https://cdn3.praedium.com.br/12337U6vRpooGV6FIo5m/31977743477918609/s2trm5a2otqzmtbhzdeym2fl_md.jpg</Item>
+      <Item medium="image" caption="img11">https://cdn3.praedium.com.br/12337U6vRpooGV6FIo5m/31977742968411761/z3hhjau2otqzmtbhzde1ndbi_md.jpg</Item>
+      <Item medium="image" caption="img12">https://cdn3.praedium.com.br/12337U6vRpooGV6FIo5m/31977745218066427/4jhzwpy2otqzmtbhzwm2nwzj_md.jpg</Item>
+      <Item medium="image" caption="img13">https://cdn3.praedium.com.br/12337U6vRpooGV6FIo5m/31977744701734836/c17kvo2otqzmtbhzwm4zdi3_md.jpg</Item>
+      <Item medium="image" caption="img14">https://cdn3.praedium.com.br/12337U6vRpooGV6FIo5m/31977746846823459/j6utouc2otqzmtbhzmqyyzcz_md.jpg</Item>
+      <Item medium="image" caption="img15">https://cdn3.praedium.com.br/12337U6vRpooGV6FIo5m/31977746280822719/9dpiwyy2otqzmtbhzmq0zddm_md.jpg</Item>
+      <Item medium="image" caption="img16">https://cdn3.praedium.com.br/12337U6vRpooGV6FIo5m/31977745759769961/xjj1dc2otqzmtbhzmq2zwvh_md.jpg</Item>
+      <Item medium="image" caption="img17">https://cdn3.praedium.com.br/12337U6vRpooGV6FIo5m/31977748041527542/eculoj42otqzmtbimtzmywm4_md.jpg</Item>
+      <Item medium="image" caption="img18">https://cdn3.praedium.com.br/12337U6vRpooGV6FIo5m/31977747348908348/sy8eznq2otqzmtbimtcynmrm_md.jpg</Item>
+      <Item medium="image" caption="img19">https://cdn3.praedium.com.br/12337U6vRpooGV6FIo5m/31977749713385166/xrpjkzs2otqzmtbimmizzwe2_md.jpg</Item>
+      <Item medium="image" caption="img20">https://cdn3.praedium.com.br/12337U6vRpooGV6FIo5m/31977749142820321/43rkqjc2otqzmtbimmi2mdgx_md.jpg</Item>
+      <Item medium="image" caption="img21">https://cdn3.praedium.com.br/12337U6vRpooGV6FIo5m/31977748643706958/deatcje2otqzmtbimmjhmtgw_md.jpg</Item>
+      <Item medium="image" caption="img22">https://cdn3.praedium.com.br/12337U6vRpooGV6FIo5m/31977750734579228/m9tciso2otqzmtbinduzymnj_md.jpg</Item>
+      <Item medium="image" caption="img23">https://cdn3.praedium.com.br/12337U6vRpooGV6FIo5m/31977750230446170/e5ybmdq2otqzmtbindu1yzq5_md.jpg</Item>
+      <Item medium="image" caption="img24">https://cdn3.praedium.com.br/12337U6vRpooGV6FIo5m/31977752313152898/jcdslu2otqzmtbinty3y2uw_md.jpg</Item>
+      <Item medium="image" caption="img25">https://cdn3.praedium.com.br/12337U6vRpooGV6FIo5m/31977751838520441/g4mtzgu2otqzmtbintzhymfm_md.jpg</Item>
+      <Item medium="image" caption="img26">https://cdn3.praedium.com.br/12337U6vRpooGV6FIo5m/31977751328347973/e4fmwcs2otqzmtbintzkytez_md.jpg</Item>
+      <Item medium="image" caption="img27">https://cdn3.praedium.com.br/12337U6vRpooGV6FIo5m/31977753548828129/pg2a4c2otqzmtbinmu5nwy2_md.jpg</Item>
+      <Item medium="image" caption="img28">https://cdn3.praedium.com.br/12337U6vRpooGV6FIo5m/31977752846074894/x6sciis2otqzmtbinmvjmdqx_md.jpg</Item>
+    </Media>
+    <VirtualTourLink>https://tour360.meupasseiovirtual.com/</VirtualTourLink>
+    <Details>
+      <UsageType>Residential</UsageType>
+      <PropertyType>Residential / Apartment</PropertyType>
+      <Description><![CDATA[Apresentamos um incrível apartamento de 242 m², situado no coração de Botafogo, próximo ao metrô, às melhores escolas e academias, além de todas as comodidades que o bairro oferece. Este imóvel foi completamente reformado e está pronto para receber você!
+
+Originalmente com 4 quartos, o apartamento foi transformado em 3, proporcionando mais espaço e conforto. Todos os quartos oferecem uma vista deslumbrante para o Cristo Redentor, e duas suítes, sendo a suíte principal equipada com um generoso closet. Um amplo roupeiro no corredor e um escritório garantem praticidade e organização.
+
+A ampla sala, iluminada e arejada, é ideal para momentos de descontração e entretenimento. A cozinha, projetada pela renomada Florence, é funcional e elegante, perfeita para preparar deliciosas refeições e receber amigos e familiares. Além disso, a marcenaria de alta qualidade da Agostini e a marcenaria Latice na sala trazem um toque especial de sofisticação ao ambiente.
+
+As janelas novas garantem excelente iluminação natural e uma brisa suave que adentra todo o imóvel, tornando este espaço ainda mais agradável. O apartamento também conta com internet de alta velocidade, oferecendo uma configuração de hotel que atende às suas necessidades modernas.
+
+Localizado em um centro de terreno, o imóvel proporciona mais privacidade e tranquilidade. O prédio conta com uma quadra poliesportiva, ideal para quem busca lazer e contato com a natureza. Para sua segurança, o portão da garagem possui um sistema de segurança dupla, garantindo tranquilidade para você e sua família.
+
+Não perca a oportunidade de viver em um apartamento que combina elegância, conforto e uma localização privilegiada em Botafogo! Entre em contato conosco e agende sua visita para conhecer este imóvel excepcional!
+
+Não é ainda o que você procura? Entre contato conosco, trabalhamos com atendimento super personalizado, fazendo uma busca e mapeamento de mercado com imóveis dentro do perfil que está buscando.
+
+Acesse o nosso site, venha descobrir o nosso jeito C' ALMA de trabalhar :)
+
+Estamos prontos para transformar sua busca em uma experiência inesquecível!]]></Description>
+      <ListPrice currency="BRL">3800000</ListPrice>
+      <LivingArea unit="square metres">242</LivingArea>
+      <PropertyAdministrationFee currency="BRL">3000</PropertyAdministrationFee>
+      <Iptu currency="BRL" period="Monthly">834</Iptu>
+      <Bedrooms>3</Bedrooms>
+      <Bathrooms>5</Bathrooms>
+      <Suites>2</Suites>
+      <YearBuilt>1970</YearBuilt>
+      <Garage>2</Garage>
+      <Features>
+        <Feature>Integrated Environments</Feature>
+        <Feature>Cooling</Feature>
+        <Feature>Kitchen Cabinets</Feature>
+        <Feature>Builtin Wardrobe</Feature>
+        <Feature>Bathroom Cabinets</Feature>
+        <Feature>Blindex Box</Feature>
+        <Feature>Closet</Feature>
+        <Feature>Copa</Feature>
+        <Feature>Large Kitchen</Feature>
+        <Feature>Home Office</Feature>
+        <Feature>Large Window</Feature>
+        <Feature>Lavabo</Feature>
+        <Feature>Planned Furniture</Feature>
+        <Feature>Dinner Room</Feature>
+        <Feature>Large Room</Feature>
+        <Feature>Panoramic View</Feature>
+        <Feature>Mountain View</Feature>
+        <Feature>TV Security</Feature>
+        <Feature>Intercom</Feature>
+        <Feature>Glass Wall</Feature>
+        <Feature>Concierge 24h</Feature>
+        <Feature>Pets Allowed</Feature>
+        <Feature>Maid's Quarters</Feature>
+        <Feature>Bicycles Place</Feature>
+        <Feature>Gas Shower</Feature>
+        <Feature>Employee Dependency</Feature>
+        <Feature>Pantry</Feature>
+        <Feature>Parking Garage</Feature>
+        <Feature>Entrance Hall</Feature>
+        <Feature>Wood Floor</Feature>
+        <Feature>Porcelain</Feature>
+        <Feature>Sports Court</Feature>
+      </Features>
+    </Details>
+    <Location displayAddress="All">
+      <Country abbreviation="BR">Brasil</Country>
+      <State abbreviation="RJ">Rio de Janeiro</State>
+      <City>Rio de Janeiro</City>
+      <Zone>Zona Sul</Zone>
+      <Neighborhood>Botafogo</Neighborhood>
+      <Address>Rua Dona Mariana</Address>
+      <StreetNumber>51</StreetNumber>
+      <Complement>701</Complement>
+      <PostalCode>22280-020</PostalCode>
+      <Latitude>-22.9513228</Latitude>
+      <Longitude>-43.1889793</Longitude>
+    </Location>
+    <ContactInfo>
+      <Name>Lotus com Alma Imóveis</Name>
+      <Email>jaqueline.lothusrj@gmail.com</Email>
+      <Website>comalmaimoveis.com.br</Website>
+      <Telephone>(21) 98150-8894</Telephone>
+      <Location>
+        <Country abbreviation="BR">Brasil</Country>
+        <State abbreviation="RJ">Rio de Janeiro</State>
+        <City>Rio de Janeiro</City>
+        <Neighborhood>Leblon</Neighborhood>
+        <Address>Rua Humberto de campos, 1003</Address>
+      </Location>
+    </ContactInfo>
+  </Listing>
   <Listing>
     <ListingID>200</ListingID>
     <Title><![CDATA[Apartamento de 370 m² de frente para o mar na Avenida Atlântica | Copacabana]]></Title>
@@ -1828,48 +1957,44 @@ Não perca a oportunidade e venha conhecer!]]></Description>
     </ContactInfo>
   </Listing>
   <Listing>
-    <ListingID>106</ListingID>
-    <Title><![CDATA[Excelente Apartamento com Vista Encantadora para as Copas das Árvores!]]></Title>
+    <ListingID>41</ListingID>
+    <Title><![CDATA[Espaçoso Apartamento de 192m² no Coração do Leblon com Vista para o Mar!]]></Title>
     <TransactionType>For Sale</TransactionType>
     <PublicationType>PREMIUM</PublicationType>
     <Media>
-      <Item medium="video">https://www.youtube.com/watch?v=0v6vNh4ICsI</Item>
-      <Item medium="image" caption="img0" primary="true">https://cdn3.praedium.com.br/12337U6vRpooGV6FIo5m/31977805896382509/rbxgkms2otqzmtblywq3mmzh_md.jpg</Item>
-      <Item medium="image" caption="img1">https://cdn3.praedium.com.br/12337U6vRpooGV6FIo5m/31977805354340682/36rtuh42otqzmtblywq5ztlh_md.jpg</Item>
-      <Item medium="image" caption="img2">https://cdn3.praedium.com.br/12337U6vRpooGV6FIo5m/31977804196028355/5lls6kq2otqzmtblowiymtq5_md.jpg</Item>
-      <Item medium="image" caption="img3">https://cdn3.praedium.com.br/12337U6vRpooGV6FIo5m/31977803093890437/8i7rl5u2otqzmtblotm0nzq3_md.jpg</Item>
-      <Item medium="image" caption="img4">https://cdn3.praedium.com.br/12337U6vRpooGV6FIo5m/31977803620031052/xttgtrg2otqzmtblowi0nwiy_md.jpg</Item>
-      <Item medium="image" caption="img5">https://cdn3.praedium.com.br/12337U6vRpooGV6FIo5m/31977804849729762/ccvkrvu2otqzmtblywrizdi4_md.jpg</Item>
-      <Item medium="image" caption="img6">https://cdn3.praedium.com.br/12337U6vRpooGV6FIo5m/31977806905814116/abywko82otqzmtblyzc3m2nh_md.jpg</Item>
-      <Item medium="image" caption="img7">https://cdn3.praedium.com.br/12337U6vRpooGV6FIo5m/31977806379611750/mvbl3zk2otqzmtblyzdhmmvk_md.jpg</Item>
-      <Item medium="image" caption="img8">https://cdn3.praedium.com.br/12337U6vRpooGV6FIo5m/31977808460467209/c3zofe02otqzmtblzdgxzjiz_md.jpg</Item>
-      <Item medium="image" caption="img9">https://cdn3.praedium.com.br/12337U6vRpooGV6FIo5m/31977807989256227/sq83zzq2otqzmtblzdg0mjkx_md.jpg</Item>
-      <Item medium="image" caption="img10">https://cdn3.praedium.com.br/12337U6vRpooGV6FIo5m/31977807431581866/uqrbl3q2otqzmtblzdg2zdli_md.jpg</Item>
-      <Item medium="image" caption="img11">https://cdn3.praedium.com.br/12337U6vRpooGV6FIo5m/31977809599139130/guxdw8e2otqzmtblzjnhogmy_md.jpg</Item>
-      <Item medium="image" caption="img12">https://cdn3.praedium.com.br/12337U6vRpooGV6FIo5m/31977809126154852/wl3zg6q2otqzmtblzjnjntey_md.jpg</Item>
-      <Item medium="image" caption="img13">https://cdn3.praedium.com.br/12337U6vRpooGV6FIo5m/31977811122030570/bfkwzu2otqzmtbmmdnhzjvh_md.jpg</Item>
-      <Item medium="image" caption="img14">https://cdn3.praedium.com.br/12337U6vRpooGV6FIo5m/31977810631963038/sbnq2g2otqzmtbmmdnkywfh_md.jpg</Item>
-      <Item medium="image" caption="img15">https://cdn3.praedium.com.br/12337U6vRpooGV6FIo5m/31977810142549512/1qotfx42otqzmtbmmdqwndy4_md.jpg</Item>
-      <Item medium="image" caption="img16">https://cdn3.praedium.com.br/12337U6vRpooGV6FIo5m/31977812162563525/npcux4c2otqzmtbmmwjizgjj_md.jpg</Item>
-      <Item medium="image" caption="img17">https://cdn3.praedium.com.br/12337U6vRpooGV6FIo5m/31977811655911015/xgztcg2otqzmtbmmwjkytzi_md.jpg</Item>
-      <Item medium="image" caption="img18">https://cdn3.praedium.com.br/12337U6vRpooGV6FIo5m/31977813696638081/rcngzac2otqzmtbmmmrhothm_md.jpg</Item>
-      <Item medium="image" caption="img19">https://cdn3.praedium.com.br/12337U6vRpooGV6FIo5m/31977813203984038/tgnsyr42otqzmtbmmmrjngrm_md.jpg</Item>
-      <Item medium="image" caption="img20">https://cdn3.praedium.com.br/12337U6vRpooGV6FIo5m/31977812790045650/zikjux42otqzmtbmmmrlnwvi_md.jpg</Item>
-      <Item medium="image" caption="img21">https://cdn3.praedium.com.br/12337U6vRpooGV6FIo5m/31977814267417278/huvugco2otqzmtbmndvlzdnk_md.jpg</Item>
+      <Item medium="video">https://www.youtube.com/watch?v=jRk1m3U2ggw</Item>
+      <Item medium="image" caption="img0" primary="true">https://cdn3.praedium.com.br/12337U6vRpooGV6FIo5m/31976781859739560/5kakfde2otqzmgnlymvlzwfl_md.jpg</Item>
+      <Item medium="image" caption="img1">https://cdn3.praedium.com.br/12337U6vRpooGV6FIo5m/31976784846088107/qmqd0xg2otqzmgnlztyxnmi1_md.jpg</Item>
+      <Item medium="image" caption="img2">https://cdn3.praedium.com.br/12337U6vRpooGV6FIo5m/31976783770345434/vo0emxs2otqzmgnlyzhinje3_md.jpg</Item>
+      <Item medium="image" caption="img3">https://cdn3.praedium.com.br/12337U6vRpooGV6FIo5m/31976783205841897/b6eoyfg2otqzmgnlyzhjmjri_md.jpg</Item>
+      <Item medium="image" caption="img4">https://cdn3.praedium.com.br/12337U6vRpooGV6FIo5m/31976782474215190/uszq3s2otqzmgnlyzkxmza5_md.jpg</Item>
+      <Item medium="image" caption="img5">https://cdn3.praedium.com.br/12337U6vRpooGV6FIo5m/31976784285021653/ojksbdy2otqzmgnlztyzmti0_md.jpg</Item>
+      <Item medium="image" caption="img6">https://cdn3.praedium.com.br/12337U6vRpooGV6FIo5m/31976786474424260/7wlee7e2otqzmgnlzjdimze1_md.jpg</Item>
+      <Item medium="image" caption="img7">https://cdn3.praedium.com.br/12337U6vRpooGV6FIo5m/31976785871698093/3wwvbcu2otqzmgnlzjdjntll_md.jpg</Item>
+      <Item medium="image" caption="img8">https://cdn3.praedium.com.br/12337U6vRpooGV6FIo5m/31976785393172253/5sfxfkw2otqzmgnlzjdknzzj_md.jpg</Item>
+      <Item medium="image" caption="img9">https://cdn3.praedium.com.br/12337U6vRpooGV6FIo5m/31976787548410753/e25r6ui2otqzmgnmmte5m2nh_md.jpg</Item>
+      <Item medium="image" caption="img10">https://cdn3.praedium.com.br/12337U6vRpooGV6FIo5m/31976786989282620/hzow83u2otqzmgnmmtfhntvi_md.jpg</Item>
+      <Item medium="image" caption="img11">https://cdn3.praedium.com.br/12337U6vRpooGV6FIo5m/31976789051518338/fmkjj5c2otqzmgnmmji0zta0_md.jpg</Item>
+      <Item medium="image" caption="img12">https://cdn3.praedium.com.br/12337U6vRpooGV6FIo5m/31976788564762331/jmoekim2otqzmgnmmji2odez_md.jpg</Item>
+      <Item medium="image" caption="img13">https://cdn3.praedium.com.br/12337U6vRpooGV6FIo5m/31976788043730383/wgisk82otqzmgnmmji4mje2_md.jpg</Item>
+      <Item medium="image" caption="img14">https://cdn3.praedium.com.br/12337U6vRpooGV6FIo5m/31976790098888683/bvcb3b02otqzmgnmm2iwyziy_md.jpg</Item>
+      <Item medium="image" caption="img15">https://cdn3.praedium.com.br/12337U6vRpooGV6FIo5m/31976789604974597/bgf46h02otqzmgnmm2ixmzk2_md.jpg</Item>
     </Media>
     <VirtualTourLink>https://tour360.meupasseiovirtual.com/</VirtualTourLink>
     <Details>
       <UsageType>Residential</UsageType>
       <PropertyType>Residential / Apartment</PropertyType>
-      <Description><![CDATA[Apresentamos este maravilhoso apartamento de 240 m², que oferece uma vista deslumbrante para as copas das árvores, garantindo privacidade e tranquilidade em seu dia a dia.
+      <Description><![CDATA[Localizado a poucos passos da praia do Leblon, este exclusivo apartamento de 192m² combina luxo e conforto em uma arquitetura bem planejada e uma localização invejável. A varanda encantadora oferece uma vista lateral para o mar, permitindo que você desfrute da brisa do oceano e de vistas relaxantes sem sair de casa.
 
-O imóvel é bem distribuído, com uma ampla sala que comporta tres ambientes, ideal para receber amigos e familiares. Conta também com um lavabo, quatro quartos, sendo duas suítes (uma delas com closet), um escritório perfeito para quem trabalha em casa, além de uma copa-cozinha funcional,  ampla área de serviço e dependência completa.
+O imóvel dispõe de uma sala ampla dividida em três ambientes, complementada por um elegante lavabo, perfeitos para receber convidados com estilo e conforto. Originalmente configurado com quatro quartos, atualmente o apartamento conta com três quartos, incluindo duas suítes, sendo a máster equipada com banheira e um espaçoso closet.
 
-Para sua comodidade, o apartamento dispõe de três vagas de garagem, garantindo espaço para você e sua família.
+Um dos quartos foi transformado em um escritório, ideal para quem trabalha em casa, enquanto outro serve como uma sala íntima ou de TV, integrada a um pequeno jardim de inverno que adiciona um toque de verde ao ambiente. Há também um banheiro que poderia ser utilizado como a terceira suíte.
 
-O edifício oferece um playground e portaria parcial, proporcionando segurança e opções de lazer para todos os moradores. Esta é uma oportunidade única para quem busca espaço, conforto e uma localização privilegiada!
+A copa cozinha é espaçosa e funcional, conectada a uma área de serviço completa com dois quartos de serviço e um banheiro. A planta circular do edifício garante que cada andar acomode apenas um apartamento, oferecendo total privacidade.
 
-Não perca a chance de viver em um lar que combina tranquilidade e praticidade! Agende sua visita e venha conhecer este incrível apartamento!
+As comodidades do condomínio incluem um playground com salão de festas, sauna (inativa) e portaria 24 horas, proporcionando segurança e lazer para todos os moradores. O apartamento ainda conta com duas vagas exclusivas de garagem e uma adicional para visitantes, um verdadeiro luxo na área.
+
+Agende sua visita hoje mesmo e venha descobrir seu novo lar!
 
 Ainda não encontrou o imóvel perfeito? Nós somos especialistas em imóveis de alto padrão nas melhores localizações do Leblon!
 
@@ -1878,50 +2003,46 @@ Entre em contato conosco! Oferecemos um atendimento excepcionalmente personaliza
 Visite nosso site e descubra o nosso jeito com Alma de trabalhar :)
 
 Estamos prontos para transformar sua busca em uma experiência inesquecível!]]></Description>
-      <ListPrice currency="BRL">4900000</ListPrice>
-      <LivingArea unit="square metres">240</LivingArea>
-      <PropertyAdministrationFee currency="BRL">4500</PropertyAdministrationFee>
-      <Iptu currency="BRL" period="Monthly">690</Iptu>
+      <ListPrice currency="BRL">6000000</ListPrice>
+      <LivingArea unit="square metres">192</LivingArea>
+      <PropertyAdministrationFee currency="BRL">7800</PropertyAdministrationFee>
+      <Iptu currency="BRL" period="Monthly">1612</Iptu>
       <Bedrooms>4</Bedrooms>
       <Bathrooms>5</Bathrooms>
       <Suites>2</Suites>
-      <YearBuilt>1985</YearBuilt>
-      <Garage>2</Garage>
+      <Garage>3</Garage>
       <Features>
         <Feature>Integrated Environments</Feature>
         <Feature>Cooling</Feature>
         <Feature>Kitchen Cabinets</Feature>
         <Feature>Builtin Wardrobe</Feature>
-        <Feature>Bathroom Cabinets</Feature>
         <Feature>Blindex Box</Feature>
-        <Feature>Barbecue Balcony</Feature>
         <Feature>Closet</Feature>
-        <Feature>Copa</Feature>
         <Feature>Large Kitchen</Feature>
         <Feature>Home Office</Feature>
         <Feature>Large Window</Feature>
         <Feature>Lavabo</Feature>
-        <Feature>Laundry</Feature>
         <Feature>Planned Furniture</Feature>
         <Feature>Dinner Room</Feature>
         <Feature>Large Room</Feature>
         <Feature>Balcony</Feature>
         <Feature>Gourmet Balcony</Feature>
         <Feature>Panoramic View</Feature>
+        <Feature>Ocean View</Feature>
+        <Feature>TV Security</Feature>
         <Feature>Intercom</Feature>
         <Feature>Walls Grids</Feature>
-        <Feature>Controlled Access</Feature>
-        <Feature>Pets Allowed</Feature>
+        <Feature>Electronic Gate</Feature>
+        <Feature>Concierge 24h</Feature>
         <Feature>Playground</Feature>
-        <Feature>Disabled Access</Feature>
+        <Feature>Party Room</Feature>
         <Feature>Maid's Quarters</Feature>
         <Feature>Bicycles Place</Feature>
-        <Feature>Gas Shower</Feature>
         <Feature>Employee Dependency</Feature>
-        <Feature>Pantry</Feature>
         <Feature>Elevator</Feature>
         <Feature>Parking Garage</Feature>
         <Feature>Entrance Hall</Feature>
+        <Feature>Burn Cement</Feature>
         <Feature>Wood Floor</Feature>
         <Feature>Porcelain</Feature>
       </Features>
@@ -1932,12 +2053,12 @@ Estamos prontos para transformar sua busca em uma experiência inesquecível!]]>
       <City>Rio de Janeiro</City>
       <Zone>Zona Sul</Zone>
       <Neighborhood>Leblon</Neighborhood>
-      <Address>Rua Humberto de Campos</Address>
-      <StreetNumber>1027</StreetNumber>
-      <Complement>400</Complement>
-      <PostalCode>22430-190</PostalCode>
-      <Latitude>-22.982972</Latitude>
-      <Longitude>-43.2251464</Longitude>
+      <Address>Rua Carlos Góis</Address>
+      <StreetNumber>83</StreetNumber>
+      <Complement>301</Complement>
+      <PostalCode>22440-040</PostalCode>
+      <Latitude>-22.9858235</Latitude>
+      <Longitude>-43.219774</Longitude>
     </Location>
     <ContactInfo>
       <Name>Lotus com Alma Imóveis</Name>
@@ -2566,6 +2687,142 @@ Acesse nosso site e descubra o nosso jeito C' ALMA de trabalhar :)]]></Descripti
       <PostalCode>23860-000</PostalCode>
       <Latitude>-22.951495096072</Latitude>
       <Longitude>-44.081705528548</Longitude>
+    </Location>
+    <ContactInfo>
+      <Name>Lotus com Alma Imóveis</Name>
+      <Email>jaqueline.lothusrj@gmail.com</Email>
+      <Website>comalmaimoveis.com.br</Website>
+      <Telephone>(21) 98150-8894</Telephone>
+      <Location>
+        <Country abbreviation="BR">Brasil</Country>
+        <State abbreviation="RJ">Rio de Janeiro</State>
+        <City>Rio de Janeiro</City>
+        <Neighborhood>Leblon</Neighborhood>
+        <Address>Rua Humberto de campos, 1003</Address>
+      </Location>
+    </ContactInfo>
+  </Listing>
+  <Listing>
+    <ListingID>57</ListingID>
+    <Title><![CDATA[Incrível Propriedade à Venda no Portobello: Seu Refúgio na Costa Verde!]]></Title>
+    <TransactionType>For Sale</TransactionType>
+    <PublicationType>STANDARD</PublicationType>
+    <Media>
+      <Item medium="video">https://www.youtube.com/watch?v=jRk1m3U2ggw</Item>
+      <Item medium="image" caption="img0" primary="true">https://cdn3.praedium.com.br/12337U6vRpooGV6FIo5m/31977026476644028/64mjlic2otqzmgrkzjg0ntbi_md.jpg</Item>
+      <Item medium="image" caption="img1">https://cdn3.praedium.com.br/12337U6vRpooGV6FIo5m/31977024837181010/a20potm2otqzmgrkztuyzgy4_md.jpg</Item>
+      <Item medium="image" caption="img2">https://cdn3.praedium.com.br/12337U6vRpooGV6FIo5m/31977022769128777/tunl8ji2otqzmgrky2q5ngu4_md.jpg</Item>
+      <Item medium="image" caption="img3">https://cdn3.praedium.com.br/12337U6vRpooGV6FIo5m/31977023330679982/ggqkk142otqzmgrkzdzkzjgw_md.jpg</Item>
+      <Item medium="image" caption="img4">https://cdn3.praedium.com.br/12337U6vRpooGV6FIo5m/31977025918138062/vztpf2a2otqzmgrkzjg2odjm_md.jpg</Item>
+      <Item medium="image" caption="img5">https://cdn3.praedium.com.br/12337U6vRpooGV6FIo5m/31977024234982665/8znvtoe2otqzmgrkztu2ztfi_md.jpg</Item>
+      <Item medium="image" caption="img6">https://cdn3.praedium.com.br/12337U6vRpooGV6FIo5m/31977025438068283/wh1z8102otqzmgrkzjg4nmi5_md.jpg</Item>
+      <Item medium="image" caption="img7">https://cdn3.praedium.com.br/12337U6vRpooGV6FIo5m/31977027604298708/olxea6o2otqzmgrlmtjhogzi_md.jpg</Item>
+      <Item medium="image" caption="img8">https://cdn3.praedium.com.br/12337U6vRpooGV6FIo5m/31977027063094400/cpyvdsc2otqzmgrlmtjjztg1_md.jpg</Item>
+      <Item medium="image" caption="img9">https://cdn3.praedium.com.br/12337U6vRpooGV6FIo5m/31977029209506104/tboc9a2otqzmgrlmjvhmdi3_md.jpg</Item>
+      <Item medium="image" caption="img10">https://cdn3.praedium.com.br/12337U6vRpooGV6FIo5m/31977028743706896/2rqdp9i2otqzmgrlmjvjywjk_md.jpg</Item>
+      <Item medium="image" caption="img11">https://cdn3.praedium.com.br/12337U6vRpooGV6FIo5m/31977028267877157/deepl8s2otqzmgrlmjvlztq3_md.jpg</Item>
+      <Item medium="image" caption="img12">https://cdn3.praedium.com.br/12337U6vRpooGV6FIo5m/31977030265739394/3jo0kaw2otqzmgrlm2nmyjm1_md.jpg</Item>
+      <Item medium="image" caption="img13">https://cdn3.praedium.com.br/12337U6vRpooGV6FIo5m/31977029742325879/eqykubm2otqzmgrlm2qyymyw_md.jpg</Item>
+      <Item medium="image" caption="img14">https://cdn3.praedium.com.br/12337U6vRpooGV6FIo5m/31977032046597697/dzuz0va2otqzmgrlngu0zjzk_md.jpg</Item>
+      <Item medium="image" caption="img15">https://cdn3.praedium.com.br/12337U6vRpooGV6FIo5m/31977031442212043/nhwjn8k2otqzmgrlngu4mgzm_md.jpg</Item>
+      <Item medium="image" caption="img16">https://cdn3.praedium.com.br/12337U6vRpooGV6FIo5m/31977030839216754/voj7ic2otqzmgrlngvhnwmz_md.jpg</Item>
+      <Item medium="image" caption="img17">https://cdn3.praedium.com.br/12337U6vRpooGV6FIo5m/31977033151159057/gqmez042otqzmgrlnmizotvk_md.jpg</Item>
+      <Item medium="image" caption="img18">https://cdn3.praedium.com.br/12337U6vRpooGV6FIo5m/31977032625584964/d0ncwci2otqzmgrlnmi2m2y4_md.jpg</Item>
+      <Item medium="image" caption="img19">https://cdn3.praedium.com.br/12337U6vRpooGV6FIo5m/31977035057453097/vhz1whs2otqzmgrln2rizjc5_md.jpg</Item>
+      <Item medium="image" caption="img20">https://cdn3.praedium.com.br/12337U6vRpooGV6FIo5m/31977034454729172/dgg7dc2otqzmgrln2rlyzk0_md.jpg</Item>
+      <Item medium="image" caption="img21">https://cdn3.praedium.com.br/12337U6vRpooGV6FIo5m/31977033804581168/auqj8jw2otqzmgrln2uxztdl_md.jpg</Item>
+      <Item medium="image" caption="img22">https://cdn3.praedium.com.br/12337U6vRpooGV6FIo5m/31977036219699981/gbvp4tm2otqzmgrlowfmyzlk_md.jpg</Item>
+      <Item medium="image" caption="img23">https://cdn3.praedium.com.br/12337U6vRpooGV6FIo5m/31977035614425396/extz87k2otqzmgrlowizngzl_md.jpg</Item>
+      <Item medium="image" caption="img24">https://cdn3.praedium.com.br/12337U6vRpooGV6FIo5m/31977036713112441/4eydhnq2otqzmgrlywniowy3_md.jpg</Item>
+    </Media>
+    <VirtualTourLink>https://tour360.meupasseiovirtual.com/</VirtualTourLink>
+    <Details>
+      <UsageType>Residential</UsageType>
+      <PropertyType>Residential / Condo</PropertyType>
+      <Description><![CDATA[Venha conhecer essa maravilhosa propriedade de 2.600m², uma ótima oportunidade para quem busca privacidade na melhor localização do Condomínio, a Ilha. 
+
+Com um amplo salão que abriga cinco ambientes, você terá espaço de sobra para receber amigos e familiares com muito conforto. A casa ainda conta com uma sala de jantar aconchegante, além de oito quartos, sendo seis suítes, incluindo uma master com hidromassagem – ideal para relaxar após um longo dia.
+
+Para completar, a propriedade ainda conta com uma casa de caseiro, garantindo conforto e autonomia. E a área externa? Um verdadeiro paraíso! Com deck e rampa para lanchas, é o lugar perfeito para aproveitar os dias ensolarados e a beleza natural da região.
+
+Localizada no renomado Condomínio Portobello, você terá segurança 24 horas por dia e acesso a uma série de comodidades incríveis. Desfrute de um clube náutico privativo, campo de futebol profissional, quadras de squash e tênis, academia, salão de jogos, hotel, resort e até safári! Sem contar a pista de pouso de 1.200 metros, heliporto, marina e uma linda praia particular.
+
+Não perca a chance de viver em um dos lugares mais desejados do Brasil! Agende sua visita e venha se encantar com essa propriedade incrível!
+
+Ainda não encontrou o que procura? Somos especialistas no Condomínio Portobello Resort & Safari :)
+
+Fale conosco! Oferecemos um atendimento super personalizado, realizando uma busca e mapeamento de mercado para encontrar imóveis que atendam ao seu perfil. 
+
+Acesse nosso site e descubra o nosso jeito C' ALMA de trabalhar :)
+
+Estamos prontos para transformar sua busca em uma experiência inesquecível!]]></Description>
+      <ListPrice currency="BRL">12000000</ListPrice>
+      <LivingArea unit="square metres">1000</LivingArea>
+      <LotArea unit="square metres">2600</LotArea>
+      <PropertyAdministrationFee currency="BRL">4000</PropertyAdministrationFee>
+      <Iptu currency="BRL" period="Monthly">0</Iptu>
+      <Bedrooms>6</Bedrooms>
+      <Bathrooms>9</Bathrooms>
+      <Suites>6</Suites>
+      <Garage>6</Garage>
+      <Features>
+        <Feature>Integrated Environments</Feature>
+        <Feature>Cooling</Feature>
+        <Feature>Kitchen Cabinets</Feature>
+        <Feature>Builtin Wardrobe</Feature>
+        <Feature>Bathtub</Feature>
+        <Feature>Blindex Box</Feature>
+        <Feature>Barbecue Balcony</Feature>
+        <Feature>Copa</Feature>
+        <Feature>Large Kitchen</Feature>
+        <Feature>Whirlpool</Feature>
+        <Feature>Lavabo</Feature>
+        <Feature>Dinner Room</Feature>
+        <Feature>Large Room</Feature>
+        <Feature>Balcony</Feature>
+        <Feature>Gourmet Balcony</Feature>
+        <Feature>Panoramic View</Feature>
+        <Feature>TV Security</Feature>
+        <Feature>Intercom</Feature>
+        <Feature>Concierge 24h</Feature>
+        <Feature>Patrol</Feature>
+        <Feature>Gym</Feature>
+        <Feature>Pets Allowed</Feature>
+        <Feature>Recreation Area</Feature>
+        <Feature>Football Field</Feature>
+        <Feature>Children Care</Feature>
+        <Feature>BBQ</Feature>
+        <Feature>Gourmet Area</Feature>
+        <Feature>Garden Area</Feature>
+        <Feature>Pool</Feature>
+        <Feature>Tennis court</Feature>
+        <Feature>Sports Court</Feature>
+        <Feature>Massage Room</Feature>
+        <Feature>Party Room</Feature>
+        <Feature>Game room</Feature>
+        <Feature>Sauna</Feature>
+        <Feature>Maid's Quarters</Feature>
+        <Feature>Employee Dependency</Feature>
+        <Feature>Pantry</Feature>
+        <Feature>Edicule</Feature>
+        <Feature>Guest Parking</Feature>
+        <Feature>Generator</Feature>
+        <Feature>Helipad</Feature>
+        <Feature>Entrance Hall</Feature>
+        <Feature>Porcelain</Feature>
+      </Features>
+    </Details>
+    <Location displayAddress="All">
+      <Country abbreviation="BR">Brasil</Country>
+      <State abbreviation="RJ">Rio de Janeiro</State>
+      <City>Mangaratiba</City>
+      <Zone>Costa Verde</Zone>
+      <Neighborhood>Condomínio Portobello</Neighborhood>
+      <Address>Portobello Resort &amp; Safári BR-101, km 434 - Mangaratiba - RJ</Address>
+      <StreetNumber>16</StreetNumber>
+      <PostalCode>23860-000</PostalCode>
+      <Latitude>-22.954474670549</Latitude>
+      <Longitude>-44.079221803072</Longitude>
     </Location>
     <ContactInfo>
       <Name>Lotus com Alma Imóveis</Name>
@@ -4365,7 +4622,7 @@ Ainda não encontrou o imóvel perfeito? Somos especialistas em imóveis de alto
 
 Visite nosso site e descubra nosso jeito com Alma de trabalhar. Estamos prontos para transformar sua busca em uma experiência inesquecível!]]></Description>
       <ListPrice currency="BRL">15750000</ListPrice>
-      <RentalPrice currency="BRL" period="Monthly">120000</RentalPrice>
+      <RentalPrice currency="BRL" period="Daily">18000</RentalPrice>
       <LivingArea unit="square metres">750</LivingArea>
       <LotArea unit="square metres">1000</LotArea>
       <PropertyAdministrationFee currency="BRL">2670</PropertyAdministrationFee>
