@@ -4,7 +4,7 @@
   <Provider>Praedium</Provider>
   <Email>integracoes@praedium.com.br</Email>
   <ContactName>Praedium Tecnologia Imobiliária</ContactName>
-  <PublishDate>2026-12-13T05:47:27</PublishDate>
+  <PublishDate>2026-12-16T05:47:27</PublishDate>
   <Telephone>13-3032 3823</Telephone>
  </Header>
  <Listings>
@@ -80,7 +80,7 @@ Agende uma visita e conheça este imóvel incrível.]]></Description>
         <Feature>Integrated Environments</Feature>
       </Features>
     </Details>
-    <Location displayAddress="All">
+    <Location displayAddress="Street">
       <Country abbreviation="BR">Brasil</Country>
       <State abbreviation="RJ">Rio de Janeiro</State>
       <City>Rio de Janeiro</City>
@@ -197,7 +197,7 @@ Estamos prontos para transformar sua busca em uma experiência inesquecível!]]>
         <Feature>Porcelain</Feature>
       </Features>
     </Details>
-    <Location displayAddress="All">
+    <Location displayAddress="Street">
       <Country abbreviation="BR">Brasil</Country>
       <State abbreviation="RJ">Rio de Janeiro</State>
       <City>Rio de Janeiro</City>
@@ -294,7 +294,7 @@ Agende sua visita!]]></Description>
         <Feature>Integrated Environments</Feature>
       </Features>
     </Details>
-    <Location displayAddress="All">
+    <Location displayAddress="Street">
       <Country abbreviation="BR">Brasil</Country>
       <State abbreviation="RJ">Rio de Janeiro</State>
       <City>Rio de Janeiro</City>
@@ -374,7 +374,7 @@ Agende sua visita com a Lotus com Alma Imóveis.]]></Description>
       <Suites>2</Suites>
       <Garage>1</Garage>
     </Details>
-    <Location displayAddress="All">
+    <Location displayAddress="Street">
       <Country abbreviation="BR">Brasil</Country>
       <State abbreviation="RJ">Rio de Janeiro</State>
       <City>Rio de Janeiro</City>
@@ -516,7 +516,7 @@ Estamos prontos para transformar sua busca em uma experiência inesquecível!]]>
         <Feature>Porcelain</Feature>
       </Features>
     </Details>
-    <Location displayAddress="All">
+    <Location displayAddress="Street">
       <Country abbreviation="BR">Brasil</Country>
       <State abbreviation="RJ">Rio de Janeiro</State>
       <City>Rio de Janeiro</City>
@@ -650,7 +650,7 @@ Estamos prontos para transformar sua busca em uma experiência inesquecível!]]>
         <Feature>Playground</Feature>
       </Features>
     </Details>
-    <Location displayAddress="All">
+    <Location displayAddress="Street">
       <Country abbreviation="BR">Brasil</Country>
       <State abbreviation="RJ">Rio de Janeiro</State>
       <City>Rio de Janeiro</City>
@@ -717,7 +717,7 @@ Ideal para quem busca apartamento de alto padrão no Leblon, em andar alto, com 
       <Suites>1</Suites>
       <Garage>1</Garage>
     </Details>
-    <Location displayAddress="All">
+    <Location displayAddress="Street">
       <Country abbreviation="BR">Brasil</Country>
       <State abbreviation="RJ">Rio de Janeiro</State>
       <City>Rio de Janeiro</City>
@@ -811,7 +811,7 @@ Agende sua visita!]]></Description>
         <Feature>Cooling</Feature>
       </Features>
     </Details>
-    <Location displayAddress="All">
+    <Location displayAddress="Street">
       <Country abbreviation="BR">Brasil</Country>
       <State abbreviation="RJ">Rio de Janeiro</State>
       <City>Rio de Janeiro</City>
@@ -917,7 +917,7 @@ Esse é um daqueles imóveis que falam por si — e pra quem sabe reconhecer um 
         <Feature>Heating</Feature>
       </Features>
     </Details>
-    <Location displayAddress="All">
+    <Location displayAddress="Street">
       <Country abbreviation="BR">Brasil</Country>
       <State abbreviation="RJ">Rio de Janeiro</State>
       <City>Rio de Janeiro</City>
@@ -1050,7 +1050,7 @@ Estamos prontos para transformar sua busca em uma experiência inesquecível!]]>
         <Feature>Party Room</Feature>
       </Features>
     </Details>
-    <Location displayAddress="All">
+    <Location displayAddress="Street">
       <Country abbreviation="BR">Brasil</Country>
       <State abbreviation="RJ">Rio de Janeiro</State>
       <City>Rio de Janeiro</City>
@@ -1174,7 +1174,7 @@ Estamos prontos para transformar sua busca em uma experiência inesquecível!]]>
         <Feature>Porcelain</Feature>
       </Features>
     </Details>
-    <Location displayAddress="All">
+    <Location displayAddress="Street">
       <Country abbreviation="BR">Brasil</Country>
       <State abbreviation="RJ">Rio de Janeiro</State>
       <City>Rio de Janeiro</City>
@@ -1324,7 +1324,7 @@ Estamos prontos para transformar sua busca em uma experiência inesquecível!]]>
         <Feature>Entrance Hall</Feature>
       </Features>
     </Details>
-    <Location displayAddress="All">
+    <Location displayAddress="Street">
       <Country abbreviation="BR">Brasil</Country>
       <State abbreviation="RJ">Rio de Janeiro</State>
       <City>Rio de Janeiro</City>
@@ -1475,7 +1475,7 @@ Estamos prontos para transformar sua busca em uma experiência inesquecível!]]>
         <Feature>Wood Floor</Feature>
       </Features>
     </Details>
-    <Location displayAddress="All">
+    <Location displayAddress="Street">
       <Country abbreviation="BR">Brasil</Country>
       <State abbreviation="RJ">Rio de Janeiro</State>
       <City>Rio de Janeiro</City>
@@ -1611,7 +1611,7 @@ Estamos prontos para transformar sua busca em uma experiência inesquecível!]]>
         <Feature>Employee Dependency</Feature>
       </Features>
     </Details>
-    <Location displayAddress="All">
+    <Location displayAddress="Street">
       <Country abbreviation="BR">Brasil</Country>
       <State abbreviation="RJ">Rio de Janeiro</State>
       <City>Rio de Janeiro</City>
@@ -1718,7 +1718,7 @@ Estamos prontos para transformar sua busca em uma experiência inesquecível!]]>
         <Feature>Controlled Access</Feature>
       </Features>
     </Details>
-    <Location displayAddress="All">
+    <Location displayAddress="Street">
       <Country abbreviation="BR">Brasil</Country>
       <State abbreviation="RJ">Rio de Janeiro</State>
       <City>Rio de Janeiro</City>
@@ -1802,7 +1802,7 @@ Não perca a oportunidade e venha conhecer!]]></Description>
       <Suites>3</Suites>
       <Garage>3</Garage>
     </Details>
-    <Location displayAddress="All">
+    <Location displayAddress="Street">
       <Country abbreviation="BR">Brasil</Country>
       <State abbreviation="RJ">Rio de Janeiro</State>
       <City>Rio de Janeiro</City>
@@ -1918,7 +1918,7 @@ Estamos prontos para transformar sua busca em uma experiência inesquecível!]]>
         <Feature>Porcelain</Feature>
       </Features>
     </Details>
-    <Location displayAddress="All">
+    <Location displayAddress="Street">
       <Country abbreviation="BR">Brasil</Country>
       <State abbreviation="RJ">Rio de Janeiro</State>
       <City>Rio de Janeiro</City>
@@ -1999,7 +1999,7 @@ Um imóvel raro no Leblon, que combina espaço, conforto e excelente localizaç�
       <Suites>2</Suites>
       <Garage>2</Garage>
     </Details>
-    <Location displayAddress="All">
+    <Location displayAddress="Street">
       <Country abbreviation="BR">Brasil</Country>
       <State abbreviation="RJ">Rio de Janeiro</State>
       <City>Rio de Janeiro</City>
@@ -2113,7 +2113,7 @@ Com uma localização privilegiada na divisa de Mangaratiba e Angra dos Reis, es
         <Feature>Pizza Oven</Feature>
       </Features>
     </Details>
-    <Location displayAddress="All">
+    <Location displayAddress="Street">
       <Country abbreviation="BR">Brasil</Country>
       <State abbreviation="RJ">Rio de Janeiro</State>
       <City>Angra dos Reis</City>
@@ -2230,7 +2230,7 @@ Agende uma visita e conheça pessoalmente este refúgio no Portogalo.]]></Descri
         <Feature>Integrated Environments</Feature>
       </Features>
     </Details>
-    <Location displayAddress="All">
+    <Location displayAddress="Street">
       <Country abbreviation="BR">Brasil</Country>
       <State abbreviation="RJ">Rio de Janeiro</State>
       <City>Angra dos Reis</City>
@@ -2400,7 +2400,7 @@ Estamos prontos para transformar sua busca em uma experiência inesquecível!]]>
         <Feature>Sanca</Feature>
       </Features>
     </Details>
-    <Location displayAddress="All">
+    <Location displayAddress="Street">
       <Country abbreviation="BR">Brasil</Country>
       <State abbreviation="RJ">Rio de Janeiro</State>
       <City>Mangaratiba</City>
@@ -2547,7 +2547,7 @@ Acesse nosso site e descubra o nosso jeito C' ALMA de trabalhar :)]]></Descripti
         <Feature>Porcelain</Feature>
       </Features>
     </Details>
-    <Location displayAddress="All">
+    <Location displayAddress="Street">
       <Country abbreviation="BR">Brasil</Country>
       <State abbreviation="RJ">Rio de Janeiro</State>
       <City>Mangaratiba</City>
@@ -2683,7 +2683,7 @@ Estamos prontos para transformar sua busca em uma experiência inesquecível!]]>
         <Feature>Porcelain</Feature>
       </Features>
     </Details>
-    <Location displayAddress="All">
+    <Location displayAddress="Street">
       <Country abbreviation="BR">Brasil</Country>
       <State abbreviation="RJ">Rio de Janeiro</State>
       <City>Mangaratiba</City>
@@ -2837,7 +2837,7 @@ Estamos prontos para transformar sua busca em uma experiência inesquecível!]]>
         <Feature>Garden Area</Feature>
       </Features>
     </Details>
-    <Location displayAddress="All">
+    <Location displayAddress="Street">
       <Country abbreviation="BR">Brasil</Country>
       <State abbreviation="RJ">Rio de Janeiro</State>
       <City>Mangaratiba</City>
@@ -2962,7 +2962,7 @@ Estamos prontos para transformar sua busca em uma experiência inesquecível!]]>
         <Feature>Porcelain</Feature>
       </Features>
     </Details>
-    <Location displayAddress="All">
+    <Location displayAddress="Street">
       <Country abbreviation="BR">Brasil</Country>
       <State abbreviation="RJ">Rio de Janeiro</State>
       <City>Mangaratiba</City>
@@ -3165,7 +3165,7 @@ Estamos prontos para transformar sua busca em uma experiência inesquecível!]]>
         <Feature>Security Camera</Feature>
       </Features>
     </Details>
-    <Location displayAddress="All">
+    <Location displayAddress="Street">
       <Country abbreviation="BR">Brasil</Country>
       <State abbreviation="RJ">Rio de Janeiro</State>
       <City>Mangaratiba</City>
@@ -3366,7 +3366,7 @@ Estamos prontos para transformar sua busca em uma experiência inesquecível!]]>
         <Feature>Lake View</Feature>
       </Features>
     </Details>
-    <Location displayAddress="All">
+    <Location displayAddress="Street">
       <Country abbreviation="BR">Brasil</Country>
       <State abbreviation="RJ">Rio de Janeiro</State>
       <City>Mangaratiba</City>
@@ -3459,7 +3459,7 @@ mas um estilo de vida onde o essencial é viver bem, de frente para o mar.]]></D
       <Suites>5</Suites>
       <Garage>5</Garage>
     </Details>
-    <Location displayAddress="All">
+    <Location displayAddress="Street">
       <Country abbreviation="BR">Brasil</Country>
       <State abbreviation="RJ">Rio de Janeiro</State>
       <City>Mangaratiba</City>
@@ -3650,7 +3650,7 @@ Temos outras opções no Condomínio, entre em contato e agende a sua visita, co
         <Feature>Elevator</Feature>
       </Features>
     </Details>
-    <Location displayAddress="All">
+    <Location displayAddress="Street">
       <Country abbreviation="BR">Brasil</Country>
       <State abbreviation="RJ">Rio de Janeiro</State>
       <City>Rio de Janeiro</City>
@@ -3755,7 +3755,7 @@ Não perca a oportunidade de viver em uma mansão que combina elegância, confor
         <Feature>Parking Garage</Feature>
       </Features>
     </Details>
-    <Location displayAddress="All">
+    <Location displayAddress="Street">
       <Country abbreviation="BR">Brasil</Country>
       <State abbreviation="RJ">Rio de Janeiro</State>
       <City>Rio de Janeiro</City>
@@ -3878,7 +3878,7 @@ Agende sua visita e conheça essa residência única.]]></Description>
         <Feature>Bathtub</Feature>
       </Features>
     </Details>
-    <Location displayAddress="All">
+    <Location displayAddress="Street">
       <Country abbreviation="BR">Brasil</Country>
       <State abbreviation="RJ">Rio de Janeiro</State>
       <City>Rio de Janeiro</City>
@@ -4022,7 +4022,7 @@ Agende sua visita e viva essa experiência de perto.]]></Description>
         <Feature>Integrated Environments</Feature>
       </Features>
     </Details>
-    <Location displayAddress="All">
+    <Location displayAddress="Street">
       <Country abbreviation="BR">Brasil</Country>
       <State abbreviation="RJ">Rio de Janeiro</State>
       <City>Rio de Janeiro</City>
@@ -4106,7 +4106,7 @@ Estamos prontos para transformar sua busca em uma experiência inesquecível!]]>
         <Feature>Paved Street</Feature>
       </Features>
     </Details>
-    <Location displayAddress="All">
+    <Location displayAddress="Street">
       <Country abbreviation="BR">Brasil</Country>
       <State abbreviation="RJ">Rio de Janeiro</State>
       <City>Mangaratiba</City>
@@ -4161,7 +4161,7 @@ Uma oportunidade para construir uma casa onde o mar faz parte da rotina, com tra
       <PropertyAdministrationFee currency="BRL">0</PropertyAdministrationFee>
       <Iptu currency="BRL" period="Monthly">0</Iptu>
     </Details>
-    <Location displayAddress="All">
+    <Location displayAddress="Street">
       <Country abbreviation="BR">Brasil</Country>
       <State abbreviation="RJ">Rio de Janeiro</State>
       <City>Mangaratiba</City>
@@ -4214,7 +4214,7 @@ Um terreno que não é apenas um espaço para construir, mas o cenário perfeito
       <PropertyAdministrationFee currency="BRL">0</PropertyAdministrationFee>
       <Iptu currency="BRL" period="Monthly">0</Iptu>
     </Details>
-    <Location displayAddress="All">
+    <Location displayAddress="Street">
       <Country abbreviation="BR">Brasil</Country>
       <State abbreviation="RJ">Rio de Janeiro</State>
       <City>Mangaratiba</City>
@@ -4267,7 +4267,7 @@ Um terreno que não é apenas um espaço para construir, mas o cenário perfeito
       <PropertyAdministrationFee currency="BRL">0</PropertyAdministrationFee>
       <Iptu currency="BRL" period="Monthly">0</Iptu>
     </Details>
-    <Location displayAddress="All">
+    <Location displayAddress="Street">
       <Country abbreviation="BR">Brasil</Country>
       <State abbreviation="RJ">Rio de Janeiro</State>
       <City>Mangaratiba</City>
@@ -4327,7 +4327,7 @@ Estamos prontos para transformar sua busca em uma experiência inesquecível!]]>
       <PropertyAdministrationFee currency="BRL">0</PropertyAdministrationFee>
       <Iptu currency="BRL" period="Monthly">0</Iptu>
     </Details>
-    <Location displayAddress="All">
+    <Location displayAddress="Street">
       <Country abbreviation="BR">Brasil</Country>
       <State abbreviation="RJ">Rio de Janeiro</State>
       <City>Mangaratiba</City>
@@ -4388,7 +4388,7 @@ Estamos prontos para transformar sua busca em uma experiência inesquecível!]]>
       <PropertyAdministrationFee currency="BRL">0</PropertyAdministrationFee>
       <Iptu currency="BRL" period="Monthly">968</Iptu>
     </Details>
-    <Location displayAddress="All">
+    <Location displayAddress="Street">
       <Country abbreviation="BR">Brasil</Country>
       <State abbreviation="RJ">Rio de Janeiro</State>
       <City>Mangaratiba</City>
@@ -4549,7 +4549,7 @@ Visite nosso site e descubra nosso jeito com Alma de trabalhar. Estamos prontos 
         <Feature>Porcelain</Feature>
       </Features>
     </Details>
-    <Location displayAddress="All">
+    <Location displayAddress="Street">
       <Country abbreviation="BR">Brasil</Country>
       <State abbreviation="RJ">Rio de Janeiro</State>
       <City>Rio de Janeiro</City>
