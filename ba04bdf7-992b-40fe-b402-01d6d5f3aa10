@@ -4,7 +4,7 @@
   <Provider>Praedium</Provider>
   <Email>integracoes@praedium.com.br</Email>
   <ContactName>Praedium Tecnologia Imobiliária</ContactName>
-  <PublishDate>2026-12-19T05:47:27</PublishDate>
+  <PublishDate>2026-12-22T05:47:27</PublishDate>
   <Telephone>13-3032 3823</Telephone>
  </Header>
  <Listings>
@@ -1276,7 +1276,7 @@ Não é ainda o que você procura? Entre contato conosco, trabalhamos com atendi
 Acesse o nosso site, venha descobrir o nosso jeito C' ALMA de trabalhar :)
 
 Estamos prontos para transformar sua busca em uma experiência inesquecível!]]></Description>
-      <ListPrice currency="BRL">6950000</ListPrice>
+      <ListPrice currency="BRL">6600000</ListPrice>
       <LivingArea unit="square metres">415</LivingArea>
       <PropertyAdministrationFee currency="BRL">4500</PropertyAdministrationFee>
       <Iptu currency="BRL" period="Monthly">2153</Iptu>
